@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# Local installer/runtime records
+.pic_selecter_install.json
+.pic_selecter_deps.stamp
+
+# User photos and generated selection output
+img/
+winners/
+waste/
+_pic_selecter/
+*.heic
+*.HEIC
+*.raw
+*.RAW
+*.arw
+*.ARW
+*.cr2
+*.CR2
+*.cr3
+*.CR3
+*.nef
+*.NEF
+*.dng
+*.DNG
+*.raf
+*.RAF
+*.orf
+*.ORF
+*.rw2
+*.RW2
+*.pef
+*.PEF
+
+# Runtime caches and logs
+.cache/
+models/
+state.json
+*.session.json
+log.txt
+job-*.log
+*.log
+
+# Local agent/tool scratch
+.agents/
+.codex/
+.superpowers/
+docs/superpowers/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+.claude/
+
+# Temporary / backup
+patch_app.py
+*.bak
+*.tmp
+.tmp_*/
